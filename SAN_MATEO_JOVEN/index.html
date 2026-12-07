@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#173b35">
+
+    <title>San Mateo Joven</title>
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+    <header>
+        <div class="logo">
+            SAN MATEO <span>JOVEN</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#categorias">Recursos</a>
+            <a href="#buzon">Participa</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>Tu municipio.<br> Tus oportunidades.</h1>
+
+        <p>
+            Descubre los recursos, actividades y oportunidades
+            que Vega de San Mateo tiene para ti.
+            Infórmate, participa y haz oír tu voz.
+        </p>
+    </section>
+
+    <main>
+        <section class="container" id="categorias">
+
+            <h2>Explora tus oportunidades</h2>
+            
+<div class="buscador">
+    <h3>¿Qué estás buscando?</h3>
+
+    <p>Encuentra recursos y oportunidades en tu municipio.</p>
+
+    <div class="buscador-controles">
+        <input
+            type="search"
+            id="busqueda"
+            placeholder="Ej. empleo, fútbol, becas..."
+            aria-label="Buscar recursos"
+        >
+
+        <select id="filtroCategoria" aria-label="Filtrar por categoría">
+            <option value="Todas">Todas las categorías</option>
+            <option value="Ocio">Ocio y cultura</option>
+            <option value="Empleo">Empleo</option>
+            <option value="Estudios">Estudios</option>
+            <option value="Deporte">Deporte</option>
+            <option value="Asociaciones">Asociaciones</option>
+            <option value="Servicios municipales">Servicios municipales</option>
+        </select>
+
+        <button onclick="buscarRecursos()">
+            Buscar
+        </button>
+    </div>
+
+    <p id="mensajeBusqueda" aria-live="polite"></p>
+</div>
+
+
+            <div class="categories">
+
+                <div class="category"
+                    onclick="mostrarCategoria('Ocio')">
+                    <div class="icon">🎭</div>
+                    <h3>Ocio y cultura</h3>
+                    <p>Actividades, talleres y eventos.</p>
+                </div>
+
+                <div class="category"
+                    onclick="mostrarCategoria('Empleo')">
+                    <div class="icon">💼</div>
+                    <h3>Empleo</h3>
+                    <p>Orientación laboral y oportunidades.</p>
+                </div>
+
+                <div class="category"
+                    onclick="mostrarCategoria('Estudios')">
+                    <div class="icon">📚</div>
+                    <h3>Estudios</h3>
+                    <p>Becas, formación y orientación académica.</p>
+                </div>
+
+                <div class="category"
+                    onclick="mostrarCategoria('Deporte')">
+                    <div class="icon">⚽</div>
+                    <h3>Deporte</h3>
+                    <p>Clubes, instalaciones y actividades.</p>
+                </div>
+
+                <div class="category"
+                    onclick="mostrarCategoria('Asociaciones')">
+                    <div class="icon">🤝</div>
+                    <h3>Asociaciones</h3>
+                    <p>Colectivos y participación juvenil.</p>
+                </div>
+
+                <div class="category"
+                    onclick="mostrarCategoria('Servicios municipales')">
+                    <div class="icon">🏛️</div>
+                    <h3>Servicios municipales</h3>
+                    <p>Ayudas, programas y recursos públicos.</p>
+                </div>
+
+            </div>
+
+     <div id="resultados">
+    <h2 id="tituloCategoria"></h2>
+
+    <p id="textoCategoria"></p>
+
+    <div id="listaRecursos"></div>
+</div>
+        </section>
+
+        <section class="suggestions" id="buzon">
+
+            <h2>Tu voz también cuenta</h2>
+
+            <p>
+                ¿Qué actividades te gustaría tener en San Mateo?
+                Comparte tus propuestas con nosotros.
+            </p>
+
+            <textarea id="propuesta"
+                placeholder="Escribe aquí tu sugerencia...">
+            </textarea>
+
+            <button onclick="enviarPropuesta()">
+                Preparar sugerencia
+            </button>
+
+            <p id="mensaje" aria-live="polite"></p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>SAN MATEO JOVEN</strong></p>
+        <p>Vega de San Mateo · Gran Canaria</p>
+        <p>Conecta. Participa. Crece.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
